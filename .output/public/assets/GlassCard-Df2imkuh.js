@@ -1,0 +1,1 @@
+import{n as e,s as t,t as n}from"./jsx-runtime-D8nDyRPw.js";import{t as r}from"./utils-B6KiDbIe.js";var i=t(e(),1),a=n(),o=(0,i.forwardRef)(({className:e,hover:t,...n},i)=>(0,a.jsx)(`div`,{ref:i,className:r(`glass rounded-3xl`,t&&`glass-hover`,e),...n}));o.displayName=`GlassCard`;export{o as t};

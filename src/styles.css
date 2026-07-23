@@ -1,0 +1,295 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * LOOP — Aurora Glass Design System
+ * Dark-only premium theme. Aqua primary, pink accent.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-aqua: var(--aqua);
+  --color-aqua-hover: var(--aqua-hover);
+  --color-aqua-light: var(--aqua-light);
+  --color-pink: var(--pink);
+  --color-pink-hover: var(--pink-hover);
+  --color-pink-light: var(--pink-light);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display:
+    "Space Grotesk Variable", "Inter Variable", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* Aurora Glass — dark by default */
+  --background: oklch(0.14 0.03 260); /* #070B14 */
+  --foreground: oklch(0.97 0.01 240); /* #F4F9FF */
+  --surface: oklch(0.18 0.035 260); /* #0C1220 */
+  --surface-2: oklch(0.22 0.04 260); /* #111A2B */
+
+  --card: oklch(0.22 0.04 260 / 0.72);
+  --card-foreground: oklch(0.97 0.01 240);
+  --popover: oklch(0.18 0.04 260);
+  --popover-foreground: oklch(0.97 0.01 240);
+
+  --primary: oklch(0.87 0.15 210); /* aqua #1DE9FF */
+  --primary-foreground: oklch(0.14 0.03 260);
+  --secondary: oklch(0.28 0.04 260);
+  --secondary-foreground: oklch(0.97 0.01 240);
+
+  --muted: oklch(0.28 0.04 260);
+  --muted-foreground: oklch(0.7 0.03 250); /* #94A3B8 */
+  --accent: oklch(0.72 0.28 340); /* pink #FF4FD8 */
+  --accent-foreground: oklch(0.14 0.03 260);
+  --destructive: oklch(0.68 0.2 20); /* #FF5D73 */
+  --destructive-foreground: oklch(0.97 0.01 240);
+
+  --border: oklch(1 0 0 / 0.08);
+  --input: oklch(1 0 0 / 0.1);
+  --ring: oklch(0.87 0.15 210 / 0.6);
+
+  --aqua: #1de9ff;
+  --aqua-hover: #00d4ff;
+  --aqua-light: #8bf3ff;
+  --pink: #ff4fd8;
+  --pink-hover: #ff70e3;
+  --pink-light: #ffc1f1;
+  --success: #00e676;
+  --warning: #ffc857;
+  --danger: #ff5d73;
+
+  --chart-1: #1de9ff;
+  --chart-2: #18d8c4;
+  --chart-3: #ff5d73;
+  --chart-4: #94a3b8;
+  --chart-5: #ff4fd8;
+
+  --sidebar: oklch(0.15 0.03 260 / 0.85);
+  --sidebar-foreground: oklch(0.97 0.01 240);
+  --sidebar-primary: oklch(0.87 0.15 210);
+  --sidebar-primary-foreground: oklch(0.14 0.03 260);
+  --sidebar-accent: oklch(1 0 0 / 0.05);
+  --sidebar-accent-foreground: oklch(0.97 0.01 240);
+  --sidebar-border: oklch(1 0 0 / 0.08);
+  --sidebar-ring: oklch(0.87 0.15 210 / 0.6);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    color-scheme: dark;
+  }
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: #070b14;
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(
+        circle at 20% 20%,
+        rgba(29, 233, 255, 0.1),
+        transparent 35%
+      ),
+      radial-gradient(
+        circle at 80% 15%,
+        rgba(255, 79, 216, 0.08),
+        transparent 30%
+      ),
+      radial-gradient(
+        circle at 70% 80%,
+        rgba(0, 212, 255, 0.06),
+        transparent 40%
+      );
+    background-attachment: fixed;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  ::selection {
+    background: rgba(29, 233, 255, 0.35);
+    color: #fff;
+  }
+}
+
+@utility glass {
+  background: rgba(18, 28, 42, 0.72);
+  backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.45),
+    0 0 30px rgba(29, 233, 255, 0.06);
+}
+@utility glass-strong {
+  background: rgba(12, 18, 32, 0.85);
+  backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+@utility glass-hover {
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.35s,
+    border-color 0.35s;
+  &:hover {
+    transform: translateY(-3px);
+    border-color: rgba(29, 233, 255, 0.35);
+    box-shadow:
+      0 30px 80px rgba(0, 0, 0, 0.5),
+      0 0 60px rgba(29, 233, 255, 0.15);
+  }
+}
+@utility text-gradient-aqua {
+  background: linear-gradient(135deg, #8bf3ff 0%, #1de9ff 50%, #18d8c4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility text-gradient-aurora {
+  background: linear-gradient(120deg, #8bf3ff 0%, #1de9ff 40%, #ff4fd8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility bg-gradient-aqua {
+  background-image: linear-gradient(135deg, #1de9ff 0%, #18d8c4 100%);
+}
+@utility bg-gradient-ai {
+  background-image: linear-gradient(135deg, #ff4fd8 0%, #d946ef 100%);
+}
+@utility ring-glow-aqua {
+  box-shadow:
+    0 0 0 1px rgba(29, 233, 255, 0.4),
+    0 0 40px rgba(29, 233, 255, 0.25);
+}
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+  }
+}
+
+@keyframes loop-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes loop-pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(29, 233, 255, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 45px rgba(29, 233, 255, 0.55);
+  }
+}
+@keyframes loop-shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+@keyframes loop-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+@utility animate-float {
+  animation: loop-float 6s ease-in-out infinite;
+}
+@utility animate-pulse-glow {
+  animation: loop-pulse-glow 3s ease-in-out infinite;
+}
+@utility animate-blink {
+  animation: loop-blink 1.2s ease-in-out infinite;
+}
+@utility shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.06),
+    transparent
+  );
+  background-size: 400px 100%;
+  animation: loop-shimmer 2s linear infinite;
+}
